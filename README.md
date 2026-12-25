@@ -1,4 +1,6 @@
-# مخبز حنين — Bakery landing page (Arabic, RTL)
+# Bakery landing page (Arabic, RTL)
+
+Arabic name: مخبز حنين
 
 A one-page site for a bakery: products with prices, a shopping cart and a live order summary.
 
@@ -6,17 +8,17 @@ A one-page site for a bakery: products with prices, a shopping cart and a live o
 
 ## What it does
 
-- Hero section with the bakery's promise and opening details
-- Product grid with prices, "featured" badges and add-to-cart buttons
-- Sticky order summary: cart items, quantities, total and a free-delivery threshold
-- Story section and product photography
-- Responsive layout, Arabic RTL, smooth-scroll navigation
+- Hero section with the bakery's promise and opening details.
+- Product grid with prices, "featured" badges and add-to-cart buttons.
+- Sticky order summary: cart items, quantities, total and a free-delivery threshold.
+- Story section and product photography.
+- Responsive layout, Arabic RTL, smooth-scroll navigation.
 
 ## Tech
 
-- HTML, CSS and vanilla JavaScript
-- Product data in `js/data.js`, cart and UI logic in `js/app.js`
-- Photos in `img/`
+- HTML, CSS and vanilla JavaScript.
+- Product data in `js/data.js`, cart and UI logic in `js/app.js`.
+- Photos in `img/`.
 
 ## Run it locally
 
