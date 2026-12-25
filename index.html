@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مخبز حنين | خبز وحلويات طازجة كل صباح</title>
+  <meta name="description" content="مخبز حنين: خبز ساوردو، كرواسون بالزبدة، وحلويات تُخبز طازجة كل صباح. اطلب أونلاين ويوصلك لباب البيت." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=5" />
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="مخبز حنين، الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">ح</span>
+        <span class="brand-text">
+          <strong>مخبز حنين</strong>
+          <small>طازج كل صباح</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="التنقل الرئيسي">
+        <ul>
+          <li><a href="#products">المنتجات</a></li>
+          <li><a href="#story">قصتنا</a></li>
+          <li><a href="#order">اطلب الآن</a></li>
+        </ul>
+      </nav>
+
+      <button class="cart-button" type="button" id="cartToggle" aria-expanded="false" aria-controls="cartPanel">
+        <span class="cart-icon" aria-hidden="true">🛒</span>
+        <span>السلة</span>
+        <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">من الفرن إلى بابك</p>
+          <h1>خبز وحلويات تُخبز كل صباح، بمكونات بسيطة وطعم يفتكره البيت.</h1>
+          <p class="hero-lead">
+            نعجن ليلًا ونخبز فجرًا. ساوردو بطيء التخمير، كرواسون بالزبدة الطبيعية، وحلويات بكمية سكر معقولة.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">تصفّح المنتجات</a>
+            <a class="btn btn-ghost" href="#story">لماذا حنين؟</a>
+          </div>
+          <ul class="hero-facts">
+            <li><strong>٦ صباحًا</strong><span>بداية الخبز</span></li>
+            <li><strong>٢٤ ساعة</strong><span>تخمير الساوردو</span></li>
+            <li><strong>توصيل</strong><span>خلال ساعتين</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art" data-parallax>
+          <div class="hero-blob" aria-hidden="true"></div>
+          <figure class="hero-card">
+            <img src="img/croissant.jpg" alt="كرواسون بالزبدة طازج من فرن المخبز" width="840" height="840" fetchpriority="high" />
+            <figcaption>
+              <span>كرواسون بالزبدة</span>
+              <span class="price-tag">٤٥ ج.م</span>
+            </figcaption>
+          </figure>
+          <p class="hero-chip">يُخبز ٦ صباحًا</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">قائمتنا اليوم</p>
+            <h2>اختر ما يصلح لفطورك</h2>
+          </div>
+          <div class="filters" role="group" aria-label="تصفية المنتجات">
+            <button class="filter is-active" type="button" data-filter="all">الكل</button>
+            <button class="filter" type="button" data-filter="featured">المميزة</button>
+            <button class="filter" type="button" data-filter="bread">خبز</button>
+            <button class="filter" type="button" data-filter="pastry">معجنات</button>
+            <button class="filter" type="button" data-filter="sweets">حلويات</button>
+          </div>
+        </div>
+
+        <p class="results-line" id="resultsLine" aria-live="polite"></p>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="container story-inner">
+        <figure class="story-art reveal">
+          <img src="img/bakery.jpg" alt="رفوف المخبز داخل الفرن وقت الصباح" width="840" height="840" loading="lazy" />
+        </figure>
+        <div class="story-copy reveal">
+          <p class="eyebrow">قصتنا</p>
+          <h2>ثلاثة مكونات، وصبر يوم كامل</h2>
+          <p>
+            بدأنا بفرن واحد في حيّ صغير، بفكرة بسيطة: خبز يستحق إنك تصحى مخصوص عشانه.
+            لا محسّنات ولا خمائر سريعة، فقط دقيق وماء وملح ووقت.
+          </p>
+          <ul class="story-list">
+            <li>عجين ساوردو يتخمر ٢٤ ساعة قبل الخبز.</li>
+            <li>زبدة طبيعية ١٠٠٪ في كل المعجنات.</li>
+            <li>نخبز على دفعات صغيرة، وما نبيع مخبوزات اليوم السابق.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="order-section" id="order">
+      <div class="container order-inner">
+        <div class="order-form-wrap reveal">
+          <p class="eyebrow">الخطوة الأخيرة</p>
+          <h2>بيانات التوصيل</h2>
+          <form id="orderForm" novalidate>
+            <div class="field">
+              <label for="name">الاسم بالكامل</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="مثال: حسين محمد" />
+              <p class="error" data-error-for="name"></p>
+            </div>
+
+            <div class="field">
+              <label for="phone">رقم الموبايل</label>
+              <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx" />
+              <p class="hint">رقم مصري من ١١ رقمًا يبدأ بـ 010 أو 011 أو 012 أو 015.</p>
+              <p class="error" data-error-for="phone"></p>
+            </div>
+
+            <div class="field">
+              <label for="address">العنوان</label>
+              <textarea id="address" name="address" rows="3" placeholder="الحي، الشارع، رقم العمارة، الدور"></textarea>
+              <p class="error" data-error-for="address"></p>
+            </div>
+
+            <div class="field">
+              <label for="notes">ملاحظات (اختياري)</label>
+              <input id="notes" name="notes" type="text" placeholder="مثال: من غير سكر زيادة" />
+            </div>
+
+            <p class="form-status" id="formStatus" role="status"></p>
+            <button class="btn btn-primary btn-block" type="submit">تأكيد الطلب</button>
+          </form>
+        </div>
+
+        <aside class="order-summary reveal" id="cartPanel">
+          <h2>ملخص الطلب</h2>
+          <ul class="summary-items" id="summaryItems"></ul>
+          <dl class="summary-totals">
+            <div><dt>المجموع الفرعي</dt><dd id="subtotal">٠ ج.م</dd></div>
+            <div><dt>التوصيل</dt><dd id="delivery">—</dd></div>
+            <div class="grand"><dt>الإجمالي</dt><dd id="total">٠ ج.م</dd></div>
+          </dl>
+          <p class="summary-note">التوصيل مجاني للطلبات فوق ٣٠٠ ج.م.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>مخبز حنين، نعمل يوميًا من ٦ صباحًا إلى ٩ مساءً.</p>
+      <p class="footer-note">
+        صفحة تجريبية مبنية بـ HTML و CSS و JavaScript. الصور من
+        <a href="https://unsplash.com" rel="noopener" target="_blank">Unsplash</a> بترخيص Unsplash.
+      </p>
+    </div>
+  </footer>
+
+  <!-- نافذة تفاصيل المنتج -->
+  <div class="modal" id="productModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" data-close-modal aria-label="إغلاق">✕</button>
+      <img class="modal-img" id="modalImg" src="" alt="" width="760" height="570" />
+      <div class="modal-body">
+        <h2 id="modalTitle"></h2>
+        <p class="modal-desc" id="modalDesc"></p>
+        <ul class="modal-meta" id="modalMeta"></ul>
+        <div class="modal-foot">
+          <span class="product-price" id="modalPrice"></span>
+          <button class="btn btn-primary" type="button" id="modalAdd">أضف إلى السلة</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js?v=5"></script>
+  <script src="js/app.js?v=5"></script>
+</body>
+</html>
